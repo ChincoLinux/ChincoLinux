@@ -1,6 +1,6 @@
-name: Auto-add issues and PRs to Roadmap project
+name: Auto-add to Roadmap Project
 
-on:
+"on":
   issues:
     types: [opened]
   pull_request:
@@ -8,7 +8,6 @@ on:
 
 permissions:
   contents: read
-  projects: write
   issues: read
   pull-requests: read
 
